@@ -1,0 +1,56 @@
+export const chartData = [
+  {
+    id: 'dept-1',
+    name: 'Sales',
+    ticketCount: 60,
+    color: '#FF6384',
+  },
+  {
+    id: 'dept-2',
+    name: 'Marketing',
+    ticketCount: 40,
+    color: '#36A2EB',
+  },
+  {
+    id: 'dept-3',
+    name: 'Development',
+    ticketCount: 80,
+    color: '#FFCE56',
+  },
+  {
+    id: 'dept-4',
+    name: 'Customer Support',
+    ticketCount: 30,
+    color: '#4BC0C0',
+  },
+  {
+    id: 'dept-5',
+    name: 'Human Resources',
+    ticketCount: 20,
+    color: '#9966FF',
+  },
+  {
+    id: 'dept-6',
+    name: 'Finance',
+    ticketCount: 50,
+    color: '#FF9F40',
+  },
+  {
+    id: 'dept-7',
+    name: 'IT',
+    ticketCount: 70,
+    color: '#C9CBCF',
+  },
+  { id: 'dept-8', name: 'Operations', ticketCount: 45, color: '#8E44AD' },
+  { id: 'dept-9', name: 'Legal', ticketCount: 25, color: '#27AE60' },
+  { id: 'dept-10', name: 'R&D', ticketCount: 55, color: '#E74C3C' },
+  { id: 'dept-11', name: 'Procurement', ticketCount: 35, color: '#2980B9' },
+  { id: 'dept-12', name: 'Logistics', ticketCount: 65, color: '#F39C12' },
+  {
+    id: 'dept-13',
+    name: 'Quality Assurance',
+    ticketCount: 15,
+    color: '#16A085',
+  },
+  { id: 'dept-14', name: 'Administration', ticketCount: 101, color: '#D35400' },
+];
